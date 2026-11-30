@@ -335,18 +335,6 @@
       </article>
     </div>
 
-    <!-- Skill-Toggle (minimal inline) -->
-    <script>
-      document.querySelectorAll('.sticker-btn').forEach(btn => {
-        btn.addEventListener('click', function () {
-          const expanded = this.getAttribute('aria-expanded') === 'true';
-          document.querySelectorAll('.sticker-btn').forEach(b => b.setAttribute('aria-expanded', 'false'));
-          this.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-        });
-      });
-      document.querySelectorAll('.poster-backdrop').forEach(bd => {
-        bd.addEventListener('click', () => { window.location.hash = '#top'; });
-      });
-    </script>
+    <script src="index.js"></script>
   </body>
 </html>

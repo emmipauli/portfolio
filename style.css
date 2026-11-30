@@ -173,6 +173,12 @@ body:has(.hero) main {
   white-space: nowrap;
 }
 
+.scroll-transition-ready .hero-name {
+  opacity: var(--title-opacity, 1);
+  transform: translate3d(0, var(--title-shift, 0), 0);
+  will-change: transform, opacity;
+}
+
 .hero-projects {
   position: absolute;
   z-index: 2;
@@ -185,15 +191,22 @@ body:has(.hero) main {
   transition: transform 0.25s ease, z-index 0s;
 }
 
-.hproj--1 { left: 0; top: 17%; width: 18%; transform: rotate(-4deg); }
-.hproj--2 { left: 14%; top: 1%; width: 27%; transform: rotate(2deg); }
-.hproj--3 { left: 38%; top: 30%; width: 15%; transform: rotate(-7deg); }
-.hproj--4 { left: 51%; top: 7%; width: 12%; transform: rotate(6deg); }
-.hproj--5 { right: 1%; top: 31%; width: 20%; transform: rotate(3deg); }
-.hproj--6 { left: 1%; bottom: -8%; width: 29%; transform: rotate(2deg); }
-.hproj--7 { left: 27%; bottom: -1%; width: 24%; transform: rotate(-3deg); }
-.hproj--8 { left: 48%; bottom: -11%; width: 28%; transform: rotate(4deg); }
-.hproj--9 { right: 3%; top: -4%; width: 22%; transform: rotate(-5deg); }
+.hproj--1 { --card-angle: -4deg; left: 0; top: 17%; width: 18%; transform: rotate(var(--card-angle)); }
+.hproj--2 { --card-angle: 2deg; left: 14%; top: 1%; width: 27%; transform: rotate(var(--card-angle)); }
+.hproj--3 { --card-angle: -7deg; left: 38%; top: 30%; width: 15%; transform: rotate(var(--card-angle)); }
+.hproj--4 { --card-angle: 6deg; left: 51%; top: 7%; width: 12%; transform: rotate(var(--card-angle)); }
+.hproj--5 { --card-angle: 3deg; right: 1%; top: 31%; width: 20%; transform: rotate(var(--card-angle)); }
+.hproj--6 { --card-angle: 2deg; left: 1%; bottom: -8%; width: 29%; transform: rotate(var(--card-angle)); }
+.hproj--7 { --card-angle: -3deg; left: 27%; bottom: -1%; width: 24%; transform: rotate(var(--card-angle)); }
+.hproj--8 { --card-angle: 4deg; left: 48%; bottom: -11%; width: 28%; transform: rotate(var(--card-angle)); }
+.hproj--9 { --card-angle: -5deg; right: 3%; top: -4%; width: 22%; transform: rotate(var(--card-angle)); }
+
+.hero.is-scroll-animated .hproj {
+  transform:
+    translate3d(var(--scroll-x, 0), var(--scroll-y, 0), 0)
+    rotate(var(--card-angle));
+  will-change: transform;
+}
 
 .hproj-img {
   position: relative;
@@ -218,6 +231,13 @@ body:has(.hero) main {
 }
 
 .hproj:hover { z-index: 10; transform: rotate(0) translateY(-0.6rem) scale(1.04); }
+
+.hero.is-scroll-animated .hproj:hover {
+  transform:
+    translate3d(var(--scroll-x, 0), calc(var(--scroll-y, 0px) - 0.6rem), 0)
+    rotate(0)
+    scale(1.04);
+}
 
 .hproj:hover .hproj-img img,
 .hproj:focus-visible .hproj-img img {
@@ -290,6 +310,12 @@ body:has(.hero) main {
   user-select: none;
 }
 
+.scroll-transition-ready .about-title {
+  opacity: var(--about-reveal, 0);
+  transform: translate3d(0, var(--about-shift, 2rem), 0);
+  transition: opacity 0.12s linear;
+  will-change: transform, opacity;
+}
 .about-scatter {
   position: relative;
   min-height: 500px;
