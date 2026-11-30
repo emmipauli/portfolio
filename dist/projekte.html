@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#efe9dc" />
+    <title>Portfolio — Emma Rabe</title>
+    <meta name="description" content="Alle Projekte von Emma Rabe: 3D, Film, Grafikdesign und interaktive Medien." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Emma Rabe, zur Startseite">emma rabe</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="index.html">Home</a>
+        <a href="projekte.html" class="nav-active">Portfolio</a>
+        <a href="index.html#profil">Über mich</a>
+        <a href="index.html#kontakt">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- PAGE TITLE -->
+      <section class="pf-hero">
+        <h1 class="pf-title">PORTFOLIO</h1>
+        <p class="pf-sub">Alle Arbeiten — 3D · Grafikdesign · Code · Film</p>
+      </section>
+
+      <!-- ═══════════════════════════════
+           PROJEKTE GRID — 3 Spalten,
+           kein Rand, Titel dezent drunter
+      ════════════════════════════════ -->
+      <section class="pf-grid-section" aria-label="Alle Projekte">
+        <div class="pf-grid">
+
+          <!-- 1 -->
+          <a href="#pf-modal-lego" class="pf-item" aria-label="Lego 3D Rendering öffnen">
+            <div class="pf-img">
+              <img src="content/3DRendering/rendering01.png" alt="Lego 3D Rendering" loading="lazy" />
+              <div class="pf-overlay">Mehr ansehen</div>
+            </div>
+            <span class="pf-name">Lego, aber real.</span>
+          </a>
+
+          <!-- 2 -->
+          <a href="#pf-modal-plakate" class="pf-item" aria-label="Werkschau Plakate öffnen">
+            <div class="pf-img">
+              <img src="content/GG/Plakat-WS2425-HA-3.png" alt="Werkschau Plakate" loading="lazy" />
+              <div class="pf-overlay">Mehr ansehen</div>
+            </div>
+            <span class="pf-name">Werkschau Plakate</span>
+          </a>
+
+          <!-- 3 -->
+          <a href="#pf-modal-chatroom" class="pf-item" aria-label="Chatroom App öffnen">
+            <div class="pf-img">
+              <img src="content/mobileComputing/chat-login-screen.jpg" alt="Emma's Chatroom" loading="lazy" />
+              <div class="pf-overlay">Mehr ansehen</div>
+            </div>
+            <span class="pf-name">Emma's Chatroom</span>
+          </a>
+
+          <!-- 4 -->
+          <a href="#pf-modal-malzan" class="pf-item" aria-label="Corporate Design öffnen">
+            <div class="pf-img">
+              <img src="content/KDM/styleguide-page-03.png" alt="Corporate Design Malzan" loading="lazy" />
+              <div class="pf-overlay">Mehr ansehen</div>
+            </div>
+            <span class="pf-name">Eine Marke mit System.</span>
+          </a>
+
+          <!-- 5 -->
+          <a href="#pf-modal-hand" class="pf-item" aria-label="3D Hand Modellierung öffnen">
+            <div class="pf-img">
+              <img src="content/3dModellierung/hand-perspektive-01.jpg" alt="3D Hand Modellierung" loading="lazy" />
+              <div class="pf-overlay">Mehr ansehen</div>
+            </div>
+            <span class="pf-name">Form &amp; Topologie</span>
+          </a>
+
+          <!-- 6 -->
+          <a href="#pf-modal-compositing" class="pf-item" aria-label="Compositing öffnen">
+            <div class="pf-img">
+              <img src="content/DBB/Motiv-Mix.png" alt="Beyond Reality Compositing" loading="lazy" />
+              <div class="pf-overlay">Mehr ansehen</div>
+            </div>
+            <span class="pf-name">Beyond Reality</span>
+          </a>
+
+          <!-- 7 -->
+          <a href="#pf-modal-game" class="pf-item" aria-label="EmMas Labyrinth öffnen">
+            <div class="pf-img">
+              <img src="content/SP/spieleprogrammierung-poster.jpg" alt="EmMas Labyrinth" loading="lazy" />
+              <div class="pf-overlay">Mehr ansehen</div>
+            </div>
+            <span class="pf-name">EmMas Labyrinth</span>
+          </a>
+
+          <!-- 8 -->
+          <a href="#pf-modal-recipes" class="pf-item" aria-label="Vegane Rezepte Website öffnen">
+            <div class="pf-img">
+              <img src="content/Frontend/Fansite/screenshots/start.jpg" alt="Pflanzlich Kochen" loading="lazy" />
+              <div class="pf-overlay">Mehr ansehen</div>
+            </div>
+            <span class="pf-name">Pflanzlich kochen</span>
+          </a>
+
+          <!-- 9 -->
+          <a href="#pf-modal-frontend" class="pf-item" aria-label="Frontend Dokumentation öffnen">
+            <div class="pf-img">
+              <img src="content/Frontend/Hausarbeit/dokumentation/banner.png" alt="Frontend Dokumentation" loading="lazy" />
+              <div class="pf-overlay">Mehr ansehen</div>
+            </div>
+            <span class="pf-name">Pflanzlich Kochen — Doku</span>
+          </a>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="kontakt">
+      <div class="footer-inner">
+        <p class="footer-eyebrow">Hast du ein Projekt im Kopf?</p>
+        <a class="footer-cta" href="mailto:emmarabe@web.de">Let's make<br /><em>something good.</em></a>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-wordmark">emma rabe</span>
+        <span>© 2026 Emma Rabe</span>
+        <a href="mailto:emmarabe@web.de">emmarabe@web.de</a>
+      </div>
+    </footer>
+
+
+    <!-- ═══════════════════════════════════════
+         PROJEKT-MODALS — Poster-Stil
+    ════════════════════════════════════════ -->
+
+    <!-- Modal: Lego -->
+    <div class="poster-modal" id="pf-modal-lego" role="dialog" aria-modal="true" aria-labelledby="pml-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">3D Rendering · Blender · 2026</span>
+          <h2 class="poster-title" id="pml-title">Lego, aber <em>real.</em></h2>
+          <p class="poster-lead">Fotorealistisches 3D-Rendering einer Lego-Minifigur — Licht, Material und Tiefe bis ins letzte Detail.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img poster-img--wide">
+            <img src="content/3DRendering/rendering01.png" alt="Lego Rendering" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/3DRendering/rendering02.png" alt="Lego Rendering 2" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/3DRendering/LegoMan-Blender.png" alt="Blender Viewport" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Tool</span><span>Blender</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2026</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>3D · Rendering</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Ziel war ein Rendering, das täuscht — zwischen Fotografie und CGI. Materialien, Licht-Setup und Compositing wurden so gewählt, dass die Minifigur wie ein echtes Objekt wirkt.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: Plakate -->
+    <div class="poster-modal" id="pf-modal-plakate" role="dialog" aria-modal="true" aria-labelledby="pmpl-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">Editorial · Typografie · 2024</span>
+          <h2 class="poster-title" id="pmpl-title">Werkschau <em>Plakate</em></h2>
+          <p class="poster-lead">Eine Serie typografischer Plakate für die Hochschulwerkschau — klar, mutig, mit Handschrift.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img">
+            <img src="content/GG/Plakat-WS2425-HA-1.png" alt="Plakat 1" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/GG/Plakat-WS2425-HA-2.png" alt="Plakat 2" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/GG/Plakat-WS2425-HA-3.png" alt="Plakat 3" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/GG/Plakat-WS2425-HA-4.png" alt="Plakat 4" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Tool</span><span>Illustrator · InDesign</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2024</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>Editorial · Print</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Typografie als Bild — die Plakatserie erkundet, wie Schrift allein Stimmung, Hierarchie und Raum erzeugen kann. Für die Werkschau 2024/25 entstanden vier Varianten.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: Chatroom -->
+    <div class="poster-modal" id="pf-modal-chatroom" role="dialog" aria-modal="true" aria-labelledby="pmc-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">Mobile App · UI/UX · 2025</span>
+          <h2 class="poster-title" id="pmc-title">Emma's <em>Chatroom</em></h2>
+          <p class="poster-lead">Eine native Chat-App mit Echtzeit-Kommunikation, Kartenintegration und durchdachtem UI-Design.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img poster-img--portrait">
+            <img src="content/mobileComputing/chat-login-screen.jpg" alt="Login Screen" />
+          </figure>
+          <figure class="poster-img poster-img--portrait">
+            <img src="content/mobileComputing/chat-nachrichtenverlauf.jpg" alt="Nachrichtenverlauf" />
+          </figure>
+          <figure class="poster-img poster-img--portrait">
+            <img src="content/mobileComputing/chat-maps-standort.jpg" alt="Kartenansicht" />
+          </figure>
+          <figure class="poster-img poster-img--portrait">
+            <img src="content/mobileComputing/chat-funktions-menu.jpg" alt="Funktionsmenü" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Plattform</span><span>Android</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2025</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>Mobile · UI/UX</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Emma's Chatroom ist eine vollständige Chat-Applikation mit Login, Räumen, Standortfunktion und Fotosharing. Das Interface wurde von Grund auf entworfen.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: Corporate Design -->
+    <div class="poster-modal" id="pf-modal-malzan" role="dialog" aria-modal="true" aria-labelledby="pmm-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">Corporate Design · Strategy · 2026</span>
+          <h2 class="poster-title" id="pmm-title">Eine Marke mit <em>System.</em></h2>
+          <p class="poster-lead">Ein vollständiges Corporate Design für Malzan — Logo, Farb- und Typosystem, Styleguide und Webprototyp.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img poster-img--wide">
+            <img src="content/KDM/styleguide-page-01.png" alt="Cover" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/KDM/styleguide-page-03.png" alt="Logo System" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/KDM/styleguide-page-16.png" alt="Farb-System" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/KDM/styleguide-page-17.png" alt="Typografie-System" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Tool</span><span>Figma · Illustrator</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2026</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>Branding · Corporate Design</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Das Corporate Design für Malzan vereint ein modulares Logo-System mit einem klaren Farb- und Schrift-Framework. Ergänzt durch einen vollständigen Webprototypen.</p>
+            <a class="poster-link" href="content/KDM/KDM-Prototyp-Gruppe-04/index.html" target="_blank" rel="noopener">Webprototyp ansehen ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: Hand -->
+    <div class="poster-modal" id="pf-modal-hand" role="dialog" aria-modal="true" aria-labelledby="pmh-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">3D Modelling · Blender · 2025</span>
+          <h2 class="poster-title" id="pmh-title">Form &amp; <em>Topologie</em></h2>
+          <p class="poster-lead">Anatomisch korrekte 3D-Modellierung einer Hand — von der Grundform bis zur sauberen Edge-Flow-Topologie.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img">
+            <img src="content/3dModellierung/hand-perspektive-01.jpg" alt="Hand 1" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/3dModellierung/hand-perspektive-02.jpg" alt="Hand 2" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/3dModellierung/hand-perspektive-03.jpg" alt="Hand 3" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/3dModellierung/hand-perspektive-04.jpg" alt="Hand 4" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Tool</span><span>Blender</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2025</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>3D · Modelling</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Jede Falte, jede Fingerbeuge wurde mit Bedacht platziert, um ein Mesh zu schaffen, das für Animation und Deformation bereit ist.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: Compositing -->
+    <div class="poster-modal" id="pf-modal-compositing" role="dialog" aria-modal="true" aria-labelledby="pmco-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">Compositing · Photoshop · 2024</span>
+          <h2 class="poster-title" id="pmco-title">Beyond <em>Reality</em></h2>
+          <p class="poster-lead">Surreale Bildwelten durch Compositing — wenn Realität und Fantasie sich überlagern.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img poster-img--wide">
+            <img src="content/DBB/Motiv-Mix.png" alt="Compositing Mix" />
+          </figure>
+          <figure class="poster-img poster-img--wide">
+            <img src="content/DBB/Landschaft.png" alt="Surreale Landschaft" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Tool</span><span>Photoshop</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2024</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>Bildbearbeitung · Compositing</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Licht, Farbe und Perspektive wurden so angepasst, dass alles wie aus einem Guss wirkt — zwischen Fotografie und surrealer Illustration.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: Spiel -->
+    <div class="poster-modal" id="pf-modal-game" role="dialog" aria-modal="true" aria-labelledby="pmg-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">Game Design · C# · Unity · 2026</span>
+          <h2 class="poster-title" id="pmg-title">EmMas <em>Labyrinth</em></h2>
+          <p class="poster-lead">Ein 3D-Labyrinthspiel entwickelt in Unity mit C# — Atmosphäre, Rätsel und ein bisschen Schrecken.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img poster-img--wide">
+            <img src="content/SP/spieleprogrammierung-poster.jpg" alt="Spieleprogrammierung" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Engine</span><span>Unity</span></div>
+            <div class="poster-fact"><span>Sprache</span><span>C#</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2026</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Spielmechanik, Leveldesign und die visuelle Sprache wurden komplett selbst gestaltet. Das Spiel ist direkt im Browser spielbar.</p>
+            <a class="poster-link" href="content/SP/spiel/spiel/index.html" target="_blank" rel="noopener">Jetzt spielen ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: Vegane Rezepte -->
+    <div class="poster-modal" id="pf-modal-recipes" role="dialog" aria-modal="true" aria-labelledby="pmr-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">Frontend · Webdesign · 2026</span>
+          <h2 class="poster-title" id="pmr-title">Pflanzlich <em>kochen</em></h2>
+          <p class="poster-lead">Eine liebevoll gestaltete Website für vegane Rezepte — klar, frisch und mit viel Liebe zum Detail.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img poster-img--wide">
+            <img src="content/Frontend/Fansite/screenshots/start.jpg" alt="Startseite" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/Frontend/Fansite/screenshots/pancakes.jpg" alt="Pancakes" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/Frontend/Fansite/screenshots/linsenbolognese.jpg" alt="Linsenbolognese" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/Frontend/Fansite/screenshots/erdnusscurry.jpg" alt="Erdnusscurry" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Tech</span><span>HTML · CSS · JS</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2026</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>Frontend · Webdesign</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Eine vollständige Website für vegane Rezepte mit responsivem Layout, animierten Elementen und durchdachter Typografie.</p>
+            <a class="poster-link" href="website-vegane-rezepte.html" target="_blank" rel="noopener">Website ansehen ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: Frontend Doku -->
+    <div class="poster-modal" id="pf-modal-frontend" role="dialog" aria-modal="true" aria-labelledby="pmf-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">UI/UX · Frontend · 2026</span>
+          <h2 class="poster-title" id="pmf-title">Pflanzlich Kochen — <em>Doku</em></h2>
+          <p class="poster-lead">Dokumentation des Designprozesses — von der Konzeptskizze bis zur fertigen Seite.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img poster-img--wide">
+            <img src="content/Frontend/Hausarbeit/dokumentation/banner.png" alt="Banner" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/Frontend/Hausarbeit/dokumentation/vorschau.png" alt="Vorschau" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/Frontend/Hausarbeit/dokumentation/header.png" alt="Header" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/Frontend/Hausarbeit/dokumentation/footer.png" alt="Footer" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Tech</span><span>HTML · CSS</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2026</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>UI/UX · Dokumentation</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Die Dokumentation zeigt den vollständigen Designprozess hinter der Rezept-Website — von der Farbpalette und Typografie bis zu den fertigen Komponenten.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <script>
+      document.querySelectorAll('.poster-backdrop').forEach(bd => {
+        bd.addEventListener('click', () => { window.location.hash = '#top'; });
+      });
+    </script>
+  </body>
+</html>
