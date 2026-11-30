@@ -1,285 +1,404 @@
-<!-- Dokumententyp HTML5 für modernen Standard deklarieren -->
-<!DOCTYPE html>
-<!-- HTML-Wurzelelement mit deutscher Sprachauszeichnung -->
+<!doctype html>
 <html lang="de">
-<!-- Kopfbereich mit Metadaten und Einstellungen -->
-<head>
-    <!-- Zeichensatz UTF-8 für saubere Darstellung von Umlauten -->
-    <meta charset="UTF-8">
-    <!-- Viewport für optimale responsive Darstellung auf Desktop, Tablet und Handy -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Titel der Webseite im Browser-Tab -->
-    <title>Emma Rabe — Portfolio | Medieninformatik &amp; Film</title>
-    <!-- Meta-Beschreibung für Suchmaschinen und Vorschauen -->
-    <meta name="description" content="Portfolio von Emma Rabe – Medieninformatik mit Schwerpunkt Film, Grafikdesign, Video und Web-Entwicklung.">
-    <!-- Verknüpfung mit der externen CSS-Stildatei style.css -->
-    <link rel="stylesheet" href="style.css">
-<!-- Ende des Kopfbereichs -->
-</head>
-<!-- Beginn des sichtbaren Webseiten-Inhalts -->
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#efe9dc" />
+    <title>Emma Rabe — Creative Portfolio 2026</title>
+    <meta name="description" content="Portfolio von Emma Rabe: 3D, Film, Grafikdesign und interaktive Medien." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
 
-    <!-- KOPFZEILE & NAVIGATION (Minimalistisch & clean – ohne Blasen) -->
+    <!-- HEADER -->
     <header class="site-header">
-        <!-- Logo-Bereich mit Namen -->
-        <div class="logo">
-            <!-- Name als Hauptlink zur Startseite -->
-            <a href="index.html" class="logo-title">Emma Rabe</a>
-        <!-- Ende des Logo-Bereichs -->
-        </div>
-
-        <!-- Aktionen im Header: Hauptnavigation -->
-        <div class="header-actions">
-            <!-- Hauptnavigationsmenü -->
-            <nav>
-                <!-- Ungeordnete Liste für Navigationslinks -->
-                <ul>
-                    <!-- Link zur Projektübersicht -->
-                    <li><a href="#projekte">Projekte</a></li>
-                    <!-- Link zum Über-Mich-Bereich -->
-                    <li><a href="#about">Über mich</a></li>
-                    <!-- Link zum Kontakt-Bereich -->
-                    <li><a href="#kontakt">Kontakt</a></li>
-                <!-- Ende der Navigationsliste -->
-                </ul>
-            <!-- Ende der Navigation -->
-            </nav>
-        <!-- Ende der Header-Aktionen -->
-        </div>
-    <!-- Ende der Kopfzeile -->
+      <a class="wordmark" href="index.html" aria-label="Emma Rabe, zur Startseite">emma rabe</a>
+      <nav aria-label="Hauptnavigation">
+        <a href="index.html">Home</a>
+        <a href="projekte.html">Portfolio</a>
+        <a href="#profil">Über mich</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
     </header>
 
-    <!-- HAUPTBEREICH DER SEITE -->
-    <main>
+    <main id="top">
 
-        <!-- HERO-SEKTION: Klares, persönliches Intro (ohne & Direction und ohne Meta-Strip) -->
-        <section id="hero" class="hero">
+      <!-- ═══════════════════════════════
+           HERO — Name groß + 5 Projekte
+           als kleine Streifen nebeneinander
+      ════════════════════════════════ -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <h1 id="hero-heading" class="hero-name">EMMA RABE</h1>
 
-            <!-- Klare, menschliche Hauptüberschrift (ohne Nachnamen) -->
-            <h1>
-                Moin, ich bin Emma.<br>
-                <span class="highlight">Medieninformatik &amp; Film.</span>
-            <!-- Ende der Hauptüberschrift -->
-            </h1>
+        <!-- 5 Projekte, alle nebeneinander, klein -->
+        <div class="hero-projects" id="arbeiten" aria-label="Ausgewählte Projekte">
 
-            <!-- Natürlicher Einleitungstext über Studium und Interessen -->
-            <p class="hero-bio">
-                Ich studiere Medieninformatik mit dem Schwerpunkt Film. Hier zeige ich ausgewählte Arbeiten aus den Bereichen Videoschnitt, Grafikdesign, Webentwicklung und Interface-Gestaltung.
-            <!-- Ende des Einleitungstexts -->
-            </p>
-
-        <!-- Ende der Hero-Sektion -->
-        </section>
-
-        <!-- PORTFOLIO-SEKTION: Die 4 Haupt-Fachbereiche (Zwischenübersichtsseiten) -->
-        <section id="projekte" class="portfolio-section">
-
-            <!-- Kopfzeile des Portfolios -->
-            <div class="portfolio-header">
-                <!-- Titel der Bereichsübersicht -->
-                <h2>Ausgewählte Arbeiten</h2>
-            <!-- Ende des Portfolio-Kopfs -->
+          <a href="#modal-lego" class="hproj hproj--1" aria-label="Lego 3D Rendering öffnen">
+            <div class="hproj-img">
+              <img src="content/3DRendering/rendering01.png" alt="Lego 3D Rendering" />
             </div>
+            <span class="hproj-title">Lego, aber real.</span>
+          </a>
 
-            <!-- PROJEKT-GRID: Minimalistisches weißes Kachel-Raster der 4 Bereiche -->
-            <div class="portfolio-grid" id="projectGrid">
-
-                <!-- BEREICH 1: Grafikdesign (führt zur Zwischenübersicht grafikdesign.html) -->
-                <a href="grafikdesign.html" class="project-card">
-                    <!-- Bildbereich mit festem Seitenverhältnis -->
-                    <div class="project-thumbnail">
-                        <!-- Vorschau-Bild aus den Grafikdesign-Projekten -->
-                        <img src="GG/Zeichenfläche 1.png" alt="Grafikdesign & Print" loading="lazy">
-                    <!-- Ende des Bildbereichs -->
-                    </div>
-                    <!-- Informationsbereich unter dem Bild -->
-                    <div class="project-info">
-                        <!-- Meta-Zeile mit Disziplin und Projektanzahl -->
-                        <div class="project-meta-row">
-                            <!-- Kategorie als reiner Text -->
-                            <span class="category-tag">Print &amp; Editorial</span>
-                            <!-- Hinweis auf enthaltene Projekte (Plakate, Bildbearbeitung, Corporate Design) -->
-                            <span class="project-year">3 Projekte</span>
-                        <!-- Ende der Meta-Zeile -->
-                        </div>
-                        <!-- Bereichstitel -->
-                        <h3>Grafikdesign</h3>
-                        <!-- Kurze Beschreibung der enthaltenen Themen -->
-                        <p>Plakatgestaltung für den Hochschulrundgang, Typografie, digitale Bildbearbeitung und Corporate Design.</p>
-                    <!-- Ende des Info-Bereichs -->
-                    </div>
-                <!-- Ende von Bereich 1 -->
-                </a>
-
-                <!-- BEREICH 2: Video & Motion Design (führt zur Zwischenübersicht video.html) -->
-                <a href="video.html" class="project-card">
-                    <!-- Bildbereich -->
-                    <div class="project-thumbnail">
-                        <!-- Vorschaubild für Video & Motion -->
-                        <img src="DBB/Landschaft.png" alt="Film & Audiovisuelle Medien" loading="lazy">
-                    <!-- Ende des Bildbereichs -->
-                    </div>
-                    <!-- Informationsbereich -->
-                    <div class="project-info">
-                        <!-- Meta-Zeile -->
-                        <div class="project-meta-row">
-                            <!-- Kategorie als reiner Text -->
-                            <span class="category-tag">Film &amp; Schnitt</span>
-                            <!-- Hinweis auf enthaltene Projekte -->
-                            <span class="project-year">2 Projekte</span>
-                        <!-- Ende der Meta-Zeile -->
-                        </div>
-                        <!-- Bereichstitel -->
-                        <h3>Film & Audiovisuelle Medien</h3>
-                        <!-- Beschreibung -->
-                        <p>Videoschnitt, Kameraarbeit, Color Grading, filmische Erzählweisen und animierte Grafiken.</p>
-                    <!-- Ende des Info-Bereichs -->
-                    </div>
-                <!-- Ende von Bereich 2 -->
-                </a>
-
-                <!-- BEREICH 3: Websites & Apps (führt zur Zwischenübersicht web-app.html) -->
-                <a href="web-app.html" class="project-card">
-                    <!-- Bildbereich -->
-                    <div class="project-thumbnail">
-                        <!-- Bildvorschau aus den Interface- und App-Projekten -->
-                        <img src="Frontend/Hausarbeit/dokumentation/vorschau.png" alt="Websites & Apps" loading="lazy">
-                    <!-- Ende des Bildbereichs -->
-                    </div>
-                    <!-- Informationsbereich -->
-                    <div class="project-info">
-                        <!-- Meta-Zeile -->
-                        <div class="project-meta-row">
-                            <!-- Kategorie als reiner Text -->
-                            <span class="category-tag">UI/UX &amp; Code</span>
-                            <!-- Hinweis auf enthaltene Projekte (Interface Design, Emma's Chatroom, Frontend Design) -->
-                            <span class="project-year">3 Projekte</span>
-                        <!-- Ende der Meta-Zeile -->
-                        </div>
-                        <!-- Bereichstitel -->
-                        <h3>Websites &amp; Apps</h3>
-                        <!-- Beschreibung -->
-                        <p>Interface Design, Prototyping in Figma, mobile Android-Anwendungen und Frontend-Websites.</p>
-                    <!-- Ende des Info-Bereichs -->
-                    </div>
-                <!-- Ende von Bereich 3 -->
-                </a>
-
-                <!-- BEREICH 4: 3D & Game Design (führt zur Zwischenübersicht 3d-gamedesign.html) -->
-                <a href="3d-gamedesign.html" class="project-card">
-                    <!-- Bildbereich -->
-                    <div class="project-thumbnail">
-                        <!-- Echtes 3D-Rendering Vorschaubild -->
-                        <img src="3DRendering/rendering01.png" alt="3D & Game Design" loading="lazy">
-                    <!-- Ende des Bildbereichs -->
-                    </div>
-                    <!-- Informationsbereich -->
-                    <div class="project-info">
-                        <!-- Meta-Zeile -->
-                        <div class="project-meta-row">
-                            <!-- Kategorie als reiner Text -->
-                            <span class="category-tag">3D &amp; CGI</span>
-                            <!-- Hinweis auf enthaltene Projekte (3D-Handmodellierung, Lego Minifigur, Spieleprogrammierung) -->
-                            <span class="project-year">3 Projekte</span>
-                        <!-- Ende der Meta-Zeile -->
-                        </div>
-                        <!-- Bereichstitel -->
-                        <h3>3D &amp; Game Design</h3>
-                        <!-- Beschreibung -->
-                        <p>Dreidimensionale Modellierung, Beleuchtungskonzepte, Texturen und virtuelle Spiel-Umgebungen.</p>
-                    <!-- Ende des Info-Bereichs -->
-                    </div>
-                <!-- Ende von Bereich 4 -->
-                </a>
-
-            <!-- Ende des Projekt-Grids -->
+          <a href="#modal-plakate" class="hproj hproj--2" aria-label="Werkschau Plakate öffnen">
+            <div class="hproj-img">
+              <img src="content/GG/Plakat-WS2425-HA-3.png" alt="Werkschau Plakate" />
             </div>
-        <!-- Ende der Portfolio-Sektion -->
-        </section>
+            <span class="hproj-title">Werkschau Plakate</span>
+          </a>
 
-        <!-- ÜBER-MICH & FÄHIGKEITEN SEKTION -->
-        <section id="about" class="about-section">
-            <!-- Kopfzeile über dem Über-Mich-Bereich wie bei Ausgewählte Arbeiten -->
-            <div class="portfolio-header">
-                <!-- Sektionstitel -->
-                <h2>Über mich</h2>
-            <!-- Ende der Kopfzeile -->
+          <a href="#modal-malzan" class="hproj hproj--3" aria-label="Corporate Design öffnen">
+            <div class="hproj-img">
+              <img src="content/KDM/styleguide-page-03.png" alt="Corporate Design" />
             </div>
+            <span class="hproj-title">Eine Marke mit System.</span>
+          </a>
 
-            <!-- Fließtext und Fähigkeiten unter der Überschrift -->
-            <div class="about-content">
-                <!-- Erster Biografie-Absatz -->
-                <p>
-                    Moin! Ich bin Emma und studiere Medieninformatik mit dem Schwerpunkt Film. Mich begeistert die Verbindung aus visueller Gestaltung und technischer Umsetzung: Von der Kameraarbeit und dem Schnitt über Print-Layouts bis hin zu Frontend-Code für das Web.
-                <!-- Ende des ersten Absatzes -->
-                </p>
-
-                <!-- Zweiter Absatz -->
-                <p>
-                    Im Studium arbeite ich regelmäßig an praxisnahen Projekten, sowohl eigenständig als auch im Team.
-                <!-- Ende des zweiten Absatzes -->
-                </p>
-
-                <!-- Container für Tools & Skills -->
-                <div class="skills-container">
-                    <!-- Label über den Skills -->
-                    <span class="skills-title">Werkzeuge &amp; Software</span>
-                    <!-- Reiner Fließtext ohne Blasen oder Kapseln -->
-                    <p class="skills-text">
-                        Adobe Premiere Pro, DaVinci Resolve, Photoshop, InDesign, Illustrator, Figma, Blender, Unity, HTML, CSS, Java, Kotlin.
-                    <!-- Ende des Fließtexts -->
-                    </p>
-                <!-- Ende des Skill-Containers -->
-                </div>
-            <!-- Ende der rechten Spalte -->
+          <a href="#modal-hand" class="hproj hproj--4" aria-label="3D Hand Modellierung öffnen">
+            <div class="hproj-img">
+              <img src="content/3dModellierung/hand-perspektive-01.jpg" alt="3D Hand Modellierung" />
             </div>
-        <!-- Ende der Über-Mich-Sektion -->
-        </section>
+            <span class="hproj-title">Form &amp; Topologie</span>
+          </a>
 
-    <!-- Ende des Hauptbereichs -->
+          <a href="#modal-game" class="hproj hproj--5" aria-label="EmMas Labyrinth öffnen">
+            <div class="hproj-img">
+              <img src="content/SP/spieleprogrammierung-poster.jpg" alt="EmMas Labyrinth" />
+            </div>
+            <span class="hproj-title">EmMas Labyrinth</span>
+          </a>
+
+          <a href="projekte.html" class="hproj-more">
+            Alle Projekte&nbsp;→
+          </a>
+
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════
+           ÜBER MICH — chaotisch wie Hero
+      ════════════════════════════════ -->
+      <section class="about-section" id="profil" aria-labelledby="about-heading">
+
+        <!-- Riesige Headline -->
+        <h2 class="about-title" id="about-heading">ABOUT ME</h2>
+
+        <!-- Scatter-Collage: Text + Bilder + SVG-Sticker durcheinander -->
+        <div class="about-scatter">
+
+          <!-- Langer Text-Block -->
+          <div class="ab ab-text ab--1">
+            <p>Ich bin Emma und studiere<br>Medieninformatik mit<br>Schwerpunkt Film<br>im 5.&nbsp;Semester.</p>
+          </div>
+
+          <!-- Foto -->
+          <div class="ab ab-photo ab--2">
+            <img src="content/DBB/DBB01.png" alt="Porträt Emma Rabe" />
+          </div>
+
+          <!-- Skill-Sticker: Blender -->
+          <div class="ab ab-sticker ab--3">
+            <button class="sticker-btn" type="button" aria-expanded="false" aria-controls="sd-1">
+              <svg viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M22 50 L32 30 L42 50 L52 30 L62 50" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="40" cy="58" r="6" fill="none" stroke="currentColor" stroke-width="2.5"/>
+              </svg>
+              <span>Blender</span>
+            </button>
+            <p class="sticker-desc" id="sd-1" hidden>3D Modellierung, Rendering &amp; Animation.</p>
+          </div>
+
+          <!-- Zweiter Text-Schnipsel -->
+          <div class="ab ab-note ab--4">
+            <p>Mein Sweet Spot liegt dort, wo <em>Gestaltung, Bewegtbild &amp; Code</em> aufeinandertreffen.</p>
+          </div>
+
+          <!-- Skill-Sticker: Figma -->
+          <div class="ab ab-sticker ab--5">
+            <button class="sticker-btn" type="button" aria-expanded="false" aria-controls="sd-2">
+              <svg viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="10" width="40" height="60" rx="20" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                <line x1="20" y1="40" x2="60" y2="40" stroke="currentColor" stroke-width="2.5"/>
+                <circle cx="40" cy="40" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              <span>Figma</span>
+            </button>
+            <p class="sticker-desc" id="sd-2" hidden>Interface-Design &amp; Prototyping.</p>
+          </div>
+
+          <!-- Zweites Foto / Compositing Bild -->
+          <div class="ab ab-photo2 ab--6">
+            <img src="content/DBB/Landschaft.png" alt="Compositing Arbeit" />
+          </div>
+
+          <!-- Skill-Sticker: Adobe CC -->
+          <div class="ab ab-sticker ab--7">
+            <button class="sticker-btn" type="button" aria-expanded="false" aria-controls="sd-3">
+              <svg viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="40,10 70,65 10,65" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                <line x1="10" y1="65" x2="70" y2="65" stroke="currentColor" stroke-width="2.5"/>
+              </svg>
+              <span>Adobe CC</span>
+            </button>
+            <p class="sticker-desc" id="sd-3" hidden>Photoshop, Illustrator, Premiere &amp; After Effects.</p>
+          </div>
+
+          <!-- Skill-Sticker: HTML/CSS -->
+          <div class="ab ab-sticker ab--8">
+            <button class="sticker-btn" type="button" aria-expanded="false" aria-controls="sd-4">
+              <svg viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="20" width="60" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M28 36 L20 40 L28 44" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M52 36 L60 40 L52 44" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="38" y1="33" x2="42" y2="47" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+              <span>HTML / CSS</span>
+            </button>
+            <p class="sticker-desc" id="sd-4" hidden>Semantisches HTML &amp; modernes CSS — sauber, zugänglich &amp; responsiv.</p>
+          </div>
+
+          <!-- Skill-Sticker: Film -->
+          <div class="ab ab-sticker ab--9">
+            <button class="sticker-btn" type="button" aria-expanded="false" aria-controls="sd-5">
+              <svg viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="20" width="45" height="35" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                <polygon points="53,30 72,25 72,55 53,50" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                <circle cx="22" cy="37" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              <span>Film &amp; Edit</span>
+            </button>
+            <p class="sticker-desc" id="sd-5" hidden>Filmsprache, Kamera &amp; Schnitt — von der Idee bis zur Postproduktion.</p>
+          </div>
+
+          <!-- Kleines Zitat-Zettelchen -->
+          <div class="ab ab-quote ab--10">
+            <p>„Vom Konzept bis zum Produkt — alles aus einer Hand."</p>
+          </div>
+
+          <!-- Skill-Sticker: JS -->
+          <div class="ab ab-sticker ab--11">
+            <button class="sticker-btn" type="button" aria-expanded="false" aria-controls="sd-6">
+              <svg viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="10" width="60" height="60" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                <text x="40" y="48" text-anchor="middle" font-size="22" fill="currentColor" font-family="monospace" font-weight="bold">JS</text>
+              </svg>
+              <span>JavaScript</span>
+            </button>
+            <p class="sticker-desc" id="sd-6" hidden>Interaktive Webentwicklung — von UI-Interaktionen bis zu Games mit C#.</p>
+          </div>
+
+        </div>
+      </section>
+
     </main>
 
-    <!-- FUßZEILE & KONTAKT -->
-    <footer id="kontakt" class="site-footer">
-
-        <!-- Call-to-Action Bereich -->
-        <div class="footer-cta">
-            <!-- Kleines Label über dem Kontakt -->
-            <span class="cta-label">Kontakt</span>
-            <!-- Klare Überschrift -->
-            <h2>Schreib mir gerne.</h2>
-        <!-- Ende der Call-to-Action -->
-        </div>
-
-        <!-- Großer klickbarer E-Mail-Link (ohne Pfeil) -->
-        <a href="mailto:emmarabe@web.de" class="email-link">
-            <!-- Die E-Mail-Adresse -->
-            <span>emmarabe@web.de</span>
-        <!-- Ende des E-Mail-Links -->
-        </a>
-
-        <!-- Untere Zeile mit Copyright und LinkedIn Link -->
-        <div class="footer-bottom-row">
-            <!-- Copyright-Hinweis -->
-            <div class="copyright">
-                <!-- Urheberrechtstext -->
-                <span>&copy; 2026 Emma Rabe.</span>
-            <!-- Ende des Copyrights -->
-            </div>
-
-            <!-- Social-Media-Links -->
-            <div class="social-links">
-                <!-- LinkedIn Link -->
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            <!-- Ende der Social Links -->
-            </div>
-        <!-- Ende der Abschlusszeile -->
-        </div>
-
-    <!-- Ende des Footers -->
+    <!-- FOOTER -->
+    <footer id="kontakt">
+      <div class="footer-inner">
+        <p class="footer-eyebrow">Hast du ein Projekt im Kopf?</p>
+        <a class="footer-cta" href="mailto:emmarabe@web.de">Let's make<br /><em>something good.</em></a>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-wordmark">emma rabe</span>
+        <span>© 2026 Emma Rabe</span>
+        <a href="mailto:emmarabe@web.de">emmarabe@web.de</a>
+      </div>
     </footer>
 
-<!-- Ende des HTML-Körpers -->
-</body>
-<!-- Ende des HTML-Dokuments -->
+
+    <!-- ═══════════════════════════════════════
+         PROJEKT-MODALS (Poster-Stil, :target)
+         Inhalt komplett in HTML
+    ════════════════════════════════════════ -->
+
+    <!-- Modal: Lego 3D Rendering -->
+    <div class="poster-modal" id="modal-lego" role="dialog" aria-modal="true" aria-labelledby="ml-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">3D Rendering · Blender · 2026</span>
+          <h2 class="poster-title" id="ml-title">Lego, aber <em>real.</em></h2>
+          <p class="poster-lead">Fotorealistisches 3D-Rendering einer Lego-Minifigur — Licht, Material und Tiefe bis ins letzte Detail.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img poster-img--wide">
+            <img src="content/3DRendering/rendering01.png" alt="Lego Rendering Vorderansicht" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/3DRendering/rendering02.png" alt="Lego Rendering zweite Perspektive" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/3DRendering/LegoMan-Blender.png" alt="Blender Viewport" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Tool</span><span>Blender</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2026</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>3D · Rendering</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Ziel war ein Rendering, das täuscht — zwischen Fotografie und CGI. Materialien, Licht-Setup und Compositing wurden so gewählt, dass die Minifigur wie ein echtes Objekt wirkt. Das Projekt hat mir gezeigt, wie wichtig Licht als gestalterisches Mittel ist.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: Werkschau Plakate -->
+    <div class="poster-modal" id="modal-plakate" role="dialog" aria-modal="true" aria-labelledby="mp-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">Editorial · Typografie · 2024</span>
+          <h2 class="poster-title" id="mp-title">Werkschau <em>Plakate</em></h2>
+          <p class="poster-lead">Eine Serie typografischer Plakate für die Hochschulwerkschau — klar, mutig, mit Handschrift.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img">
+            <img src="content/GG/Plakat-WS2425-HA-1.png" alt="Plakat 1" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/GG/Plakat-WS2425-HA-2.png" alt="Plakat 2" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/GG/Plakat-WS2425-HA-3.png" alt="Plakat 3" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/GG/Plakat-WS2425-HA-4.png" alt="Plakat 4" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Tool</span><span>Illustrator · InDesign</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2024</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>Editorial · Print</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Typografie als Bild — die Plakatserie erkundet, wie Schrift allein Stimmung, Hierarchie und Raum erzeugen kann. Für die Werkschau 2024/25 entstanden vier Varianten, die zusammen ein Gesamtbild ergeben.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: Corporate Design Malzan -->
+    <div class="poster-modal" id="modal-malzan" role="dialog" aria-modal="true" aria-labelledby="mm-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">Corporate Design · Strategy · 2026</span>
+          <h2 class="poster-title" id="mm-title">Eine Marke mit <em>System.</em></h2>
+          <p class="poster-lead">Ein vollständiges Corporate Design für Malzan — Logo, Farb- und Typosystem, Styleguide und Webprototyp.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img poster-img--wide">
+            <img src="content/KDM/styleguide-page-01.png" alt="Styleguide Cover" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/KDM/styleguide-page-03.png" alt="Logo System" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/KDM/styleguide-page-16.png" alt="Farb-System" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/KDM/styleguide-page-17.png" alt="Typografie-System" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Tool</span><span>Figma · Illustrator</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2026</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>Branding · Corporate Design</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Das Corporate Design für Malzan vereint ein modulares Logo-System mit einem klaren Farb- und Schrift-Framework. Ergänzt durch einen vollständigen Webprototypen, der das System im digitalen Kontext zeigt.</p>
+            <a class="poster-link" href="content/KDM/KDM-Prototyp-Gruppe-04/index.html" target="_blank" rel="noopener">Webprototyp ansehen ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: Hand Modellierung -->
+    <div class="poster-modal" id="modal-hand" role="dialog" aria-modal="true" aria-labelledby="mh-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">3D Modelling · Blender · 2025</span>
+          <h2 class="poster-title" id="mh-title">Form &amp; <em>Topologie</em></h2>
+          <p class="poster-lead">Anatomisch korrekte 3D-Modellierung einer Hand — von der Grundform bis zur sauberen Edge-Flow-Topologie.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img">
+            <img src="content/3dModellierung/hand-perspektive-01.jpg" alt="Hand Perspektive 1" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/3dModellierung/hand-perspektive-02.jpg" alt="Hand Perspektive 2" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/3dModellierung/hand-perspektive-03.jpg" alt="Hand Perspektive 3" />
+          </figure>
+          <figure class="poster-img">
+            <img src="content/3dModellierung/hand-perspektive-04.jpg" alt="Hand Perspektive 4" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Tool</span><span>Blender</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2025</span></div>
+            <div class="poster-fact"><span>Kategorie</span><span>3D · Modelling</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">Die Modellierung der Hand stand ganz im Zeichen von Edge-Flow und anatomischer Korrektheit. Jede Falte, jede Fingerbeuge wurde mit Bedacht platziert, um ein Mesh zu schaffen, das für Animation und Deformation bereit ist.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Modal: EmMas Labyrinth -->
+    <div class="poster-modal" id="modal-game" role="dialog" aria-modal="true" aria-labelledby="mg-title">
+      <div class="poster-backdrop"></div>
+      <article class="poster-sheet">
+        <a class="poster-close" href="#top" aria-label="Schließen">×</a>
+        <div class="poster-header">
+          <span class="poster-tag">Game Design · C# · Unity · 2026</span>
+          <h2 class="poster-title" id="mg-title">EmMas <em>Labyrinth</em></h2>
+          <p class="poster-lead">Ein 3D-Labyrinthspiel entwickelt in Unity mit C# — Atmosphäre, Rätsel und ein bisschen Schrecken.</p>
+        </div>
+        <div class="poster-gallery">
+          <figure class="poster-img poster-img--wide">
+            <img src="content/SP/spieleprogrammierung-poster.jpg" alt="Spieleprogrammierung Poster" />
+          </figure>
+        </div>
+        <div class="poster-info">
+          <div class="poster-facts">
+            <div class="poster-fact"><span>Engine</span><span>Unity</span></div>
+            <div class="poster-fact"><span>Sprache</span><span>C#</span></div>
+            <div class="poster-fact"><span>Jahr</span><span>2026</span></div>
+          </div>
+          <div class="poster-info-body">
+            <p class="poster-desc">EmMas Labyrinth ist ein atmosphärisches 3D-Spiel, das in Unity entwickelt wurde. Spielmechanik, Leveldesign und die visuelle Sprache wurden komplett selbst gestaltet. Das Spiel ist direkt im Browser spielbar.</p>
+            <a class="poster-link" href="content/SP/spiel/spiel/index.html" target="_blank" rel="noopener">Jetzt spielen ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Skill-Toggle (minimal inline) -->
+    <script>
+      document.querySelectorAll('.sticker-btn').forEach(btn => {
+        btn.addEventListener('click', function () {
+          const expanded = this.getAttribute('aria-expanded') === 'true';
+          document.querySelectorAll('.sticker-btn').forEach(b => b.setAttribute('aria-expanded', 'false'));
+          this.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+        });
+      });
+      document.querySelectorAll('.poster-backdrop').forEach(bd => {
+        bd.addEventListener('click', () => { window.location.hash = '#top'; });
+      });
+    </script>
+  </body>
 </html>
