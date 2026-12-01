@@ -126,10 +126,11 @@ body:has(.hero) main {
 .hero {
   position: relative;
   width: 100%;
-  min-height: clamp(720px, 66vw, 900px);
+  height: 100svh;
+  min-height: 620px;
   margin: 0;
   padding: clamp(1rem, 2vw, 2rem) clamp(1.25rem, 4vw, 4rem);
-  overflow: hidden;
+  overflow: clip;
   background: #f8f6f0;
 }
 
@@ -139,7 +140,7 @@ body:has(.hero) main {
   width: 100%;
   height: auto;
   min-height: 1.5rem;
-  padding: 0 0 0.55rem;
+  padding: 0;
   background: transparent;
   backdrop-filter: none;
   border-bottom: 0;
@@ -147,22 +148,10 @@ body:has(.hero) main {
 
 .hero .wordmark { color: #3e0d0f; }
 
-.hero-kicker {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-bottom: 0.6rem;
-  border-bottom: 1px solid rgba(33, 29, 26, 0.13);
-  font-size: clamp(0.55rem, 0.75vw, 0.68rem);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  opacity: 0.55;
-}
-
 .hero-name {
   position: relative;
   z-index: 1;
-  margin: clamp(1rem, 2.5vw, 2.25rem) 0 0;
+  margin: clamp(1.25rem, 2.5vw, 2.5rem) 0 0;
   font-family: var(--display);
   font-weight: 400;
   font-size: clamp(5.5rem, 16.8vw, 17rem);
@@ -182,7 +171,7 @@ body:has(.hero) main {
 .hero-projects {
   position: absolute;
   z-index: 2;
-  inset: 29% clamp(1.25rem, 4vw, 4rem) 1.25rem;
+  inset: 27% clamp(1.25rem, 4vw, 4rem) 2%;
 }
 
 .hproj {
@@ -191,15 +180,15 @@ body:has(.hero) main {
   transition: transform 0.25s ease, z-index 0s;
 }
 
-.hproj--1 { --card-angle: -4deg; left: 0; top: 17%; width: 18%; transform: rotate(var(--card-angle)); }
-.hproj--2 { --card-angle: 2deg; left: 14%; top: 1%; width: 27%; transform: rotate(var(--card-angle)); }
-.hproj--3 { --card-angle: -7deg; left: 38%; top: 30%; width: 15%; transform: rotate(var(--card-angle)); }
-.hproj--4 { --card-angle: 6deg; left: 51%; top: 7%; width: 12%; transform: rotate(var(--card-angle)); }
-.hproj--5 { --card-angle: 3deg; right: 1%; top: 31%; width: 20%; transform: rotate(var(--card-angle)); }
-.hproj--6 { --card-angle: 2deg; left: 1%; bottom: -8%; width: 29%; transform: rotate(var(--card-angle)); }
-.hproj--7 { --card-angle: -3deg; left: 27%; bottom: -1%; width: 24%; transform: rotate(var(--card-angle)); }
-.hproj--8 { --card-angle: 4deg; left: 48%; bottom: -11%; width: 28%; transform: rotate(var(--card-angle)); }
-.hproj--9 { --card-angle: -5deg; right: 3%; top: -4%; width: 22%; transform: rotate(var(--card-angle)); }
+.hproj--1 { --card-angle: -4deg; left: 0; top: 14%; width: 14%; transform: rotate(var(--card-angle)); }
+.hproj--2 { --card-angle: 2deg; left: 12%; top: 1%; width: 20%; transform: rotate(var(--card-angle)); }
+.hproj--3 { --card-angle: -7deg; left: 31%; top: 24%; width: 11%; transform: rotate(var(--card-angle)); }
+.hproj--4 { --card-angle: 6deg; left: 41%; top: 5%; width: 10%; transform: rotate(var(--card-angle)); }
+.hproj--5 { --card-angle: 3deg; right: 0; top: 27%; width: 15%; transform: rotate(var(--card-angle)); }
+.hproj--6 { --card-angle: 2deg; left: 3%; bottom: 1%; width: 20%; transform: rotate(var(--card-angle)); }
+.hproj--7 { --card-angle: -3deg; left: 25%; bottom: 5%; width: 18%; transform: rotate(var(--card-angle)); }
+.hproj--8 { --card-angle: 4deg; left: 48%; bottom: 0; width: 20%; transform: rotate(var(--card-angle)); }
+.hproj--9 { --card-angle: -5deg; right: 10%; top: 0; width: 16%; transform: rotate(var(--card-angle)); }
 
 .hero.is-scroll-animated .hproj {
   transform:
@@ -264,23 +253,6 @@ body:has(.hero) main {
 
 .hproj:hover .hproj-title { color: var(--red); }
 
-.hproj-more {
-  position: absolute;
-  right: 1.35rem;
-  bottom: 1.1rem;
-  z-index: 20;
-  padding: 0.55rem 0.75rem;
-  background: #f8f6f0;
-  border: 1px solid var(--ink);
-  font-size: 0.65rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  white-space: nowrap;
-  transition: color 0.2s, background 0.2s;
-}
-
-.hproj-more:hover { color: #f8f6f0; background: #3e0d0f; }
-
 /* ══════════════════════════════════════════════
    ÜBER MICH — Moodboard
 ══════════════════════════════════════════════ */
@@ -315,6 +287,12 @@ body:has(.hero) main {
   transform: translate3d(0, var(--about-shift, 2rem), 0);
   transition: opacity 0.12s linear;
   will-change: transform, opacity;
+}
+
+.scroll-transition-ready .about-scatter .ab {
+  translate: 0 var(--about-fly-y, 45svh);
+  opacity: var(--about-item-opacity, 0);
+  will-change: translate, opacity;
 }
 .about-scatter {
   position: relative;
@@ -875,11 +853,11 @@ footer {
   }
 
   .hero {
-    min-height: 710px;
+    height: 100svh;
+    min-height: 560px;
     padding: 0.85rem;
   }
 
-  .hero-kicker { font-size: 0.48rem; }
   .hero-name {
     margin-top: 1.3rem;
     font-size: 18.4vw;
@@ -895,12 +873,6 @@ footer {
   .hproj--7 { left: 34%; bottom: 4%; width: 36%; }
   .hproj--8 { right: 0; bottom: -1%; width: 35%; }
   .hproj--9 { right: 0; top: 0; width: 32%; }
-
-  .hproj-more {
-    right: 0.65rem;
-    bottom: 0.65rem;
-    font-size: 0.55rem;
-  }
 
   .about-section {
     min-height: auto;

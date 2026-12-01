@@ -9,12 +9,15 @@ document.querySelectorAll(".poster-backdrop").forEach((backdrop) => {
 
 const hero = document.querySelector(".hero");
 const heroTitle = document.querySelector(".hero-name");
+const aboutSection = document.querySelector(".about-section");
 const aboutTitle = document.querySelector(".about-title");
 const projectCards = [...document.querySelectorAll(".hero-projects .hproj")];
+const aboutItems = [...document.querySelectorAll(".about-scatter .ab")];
 
 if (
   hero &&
   heroTitle &&
+  aboutSection &&
   aboutTitle &&
   projectCards.length &&
   !window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -30,14 +33,14 @@ if (
 
   const updateTransition = () => {
     const heroRect = hero.getBoundingClientRect();
-    const progress = clamp(-heroRect.top / (heroRect.height * 0.78));
+    const progress = clamp(-heroRect.top / (heroRect.height * 0.9));
     const easedProgress = easeInOut(progress);
-    const titleSwitchPoint = 0.56;
+    const titleSwitchPoint = 0.58;
     const titleDistance = Math.abs(progress - titleSwitchPoint);
     const titleOpacity = clamp(titleDistance / 0.11);
 
     projectCards.forEach((card, index) => {
-      const depth = 0.2 + (index % 4) * 0.035;
+      const depth = 0.68 + (index % 4) * 0.075;
       const verticalShift = -heroRect.height * easedProgress * depth;
       const horizontalShift =
         heroRect.width *
@@ -58,15 +61,30 @@ if (
     heroTitle.style.setProperty("--title-opacity", titleOpacity.toFixed(3));
     heroTitle.style.setProperty(
       "--title-shift",
-      `${(heroRect.height * easedProgress * 0.12).toFixed(2)}px`
+      `${Math.min(Math.max(-heroRect.top, 0), heroRect.height * 0.76).toFixed(2)}px`
     );
 
-    const aboutReveal = clamp((progress - 0.62) / 0.3);
+    const aboutRect = aboutSection.getBoundingClientRect();
+    const aboutReveal = clamp(
+      (window.innerHeight - aboutRect.top) / (window.innerHeight * 0.82)
+    );
+    const easedAboutReveal = easeInOut(aboutReveal);
     aboutTitle.style.setProperty("--about-reveal", aboutReveal.toFixed(3));
     aboutTitle.style.setProperty(
       "--about-shift",
-      `${((1 - aboutReveal) * 32).toFixed(2)}px`
+      `${((1 - easedAboutReveal) * 32).toFixed(2)}px`
     );
+
+    aboutItems.forEach((item, index) => {
+      const delay = (index % 5) * 0.045;
+      const itemProgress = easeInOut(clamp((aboutReveal - delay) / (1 - delay)));
+      const flyDistance = window.innerHeight * (0.58 + (index % 3) * 0.08);
+      item.style.setProperty(
+        "--about-fly-y",
+        `${((1 - itemProgress) * flyDistance).toFixed(2)}px`
+      );
+      item.style.setProperty("--about-item-opacity", itemProgress.toFixed(3));
+    });
     frameRequested = false;
   };
 
